@@ -4,6 +4,6 @@
     "lint": "stylebook . -e=.venv,node_modules,build,website"
   },
   "devDependencies": {
-    "@hanggrian/stylebook": "0.2.0"
+    "@hanggrian/stylebook": "0.3.2"
   }
 }
