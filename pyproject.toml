@@ -4,5 +4,5 @@ lint = "stylebook . -e=.venv,node_modules,gradlew.bat,pnpm-lock.yaml,build"
 [dependency-groups]
 dev = [
   "poethepoet",
-  "stylebook==0.2.0",
+  "stylebook==0.3.2",
 ]
